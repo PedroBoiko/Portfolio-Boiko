@@ -7,7 +7,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
 <script id="tailwind-config">
         tailwind.config = {
-
             darkMode: "class",
             theme: {
                 extend: {
@@ -220,7 +219,7 @@
 <div class="w-2.5 h-2.5 rounded-full bg-green-500/50"></div>
 </div>
 <div class="aspect-[16/10] overflow-hidden">
-<img alt="Pizza Roma" class="w-full h-full object-cover object-top" src="https://lh3.googleusercontent.com/aida/AP1WRLvCuQ5xajbhUUnwigtNikg7JmCFUq7AxGytbIaBJ3GfZ1ppSzNNBCAXyDtfvR7njuGNTwoT4p5kxU--8Ty2jxzypmiHk3z6WWSB4vWJXHXwk0E5Yto3PGcxWQmAD_JgVb_2IeGjDQeaTaUfI4pfhvZpAj-uhupwWdciLIt7Ah7FP1MMC1ojpcBDM-jamYO9z4uDPYok79q8lL_8IGnDnIfiDWsaFUJaW-QV0bC5qB71NV4OTz9iZqQLg7A">
+<img alt="Pizza Roma" class="w-full h-full object-cover object-top" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&amp;w=2070&amp;auto=format&amp;fit=crop">
 </div>
 </div>
 </div>
@@ -245,7 +244,7 @@
 <div class="w-2.5 h-2.5 rounded-full bg-green-500/50"></div>
 </div>
 <div class="aspect-[16/10] overflow-hidden">
-<img alt="Forge Fitness" class="w-full h-full object-cover object-top" src="https://lh3.googleusercontent.com/aida/AP1WRLv8e3F-F66qwQDCCnp4GkOsBndJP8CGoi6fsxvlLVcxDLlLHNJnklp-PPH2vwVs4QoqNHOS6p1M34t2_vCN65ieVF0NYP4PfW6hJWDIgqmFJc8PElW1WnqaOlbdgGrN3k2sYOefO2r7rGKh5OLfdXRV_ROcDRTZXOTDn7ZlrnarbLCVXYCnJk5ZmDkO_5QA9fkvCQpKgkmBZdfDXc183iG_vdlfVx8Mdqhp_C6EI8yxZhdtA3-1vpGTcw">
+<img alt="Forge Fitness" class="w-full h-full object-cover object-top" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&amp;w=2070&amp;auto=format&amp;fit=crop">
 </div>
 </div>
 </div>
@@ -411,7 +410,7 @@
 </div>
 </div>
 <div class="reveal glass-card p-8 md:p-12 rounded-[2.5rem] shadow-2xl active border-white/10" id="form-container">
-<form action="https://formspree.io/f/xykrrwer" class="space-y-8" id="contact-form" method="POST">
+<form action="https://formspree.io/f/boikopedro.studio@gmail.com" class="space-y-8" id="contact-form" method="POST">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="space-y-3">
 <label class="font-mono text-[10px] text-on-surface/50 uppercase tracking-widest ml-1">Nombre</label>
@@ -554,7 +553,7 @@
                 submitBtn.innerHTML = 'Enviando...';
                 
                 try {
-                    const response = await fetch('https://formspree.io/f/xykrrwer', {
+                    const response = await fetch('https://formspree.io/f/mqaeardb', {
                         method: 'POST',
                         body: new FormData(contactForm),
                         headers: {
@@ -577,18 +576,19 @@
                         throw new Error('Server returned ' + response.status);
                     }
                 } catch (error) {
-    console.error("ERROR COMPLETO:", error);
-    console.error(error.stack);
-
-    alert(error.message);
-
-    submitBtn.disabled = false;
-    submitBtn.innerHTML = originalBtnText;
-}
+                    console.error('Submission error:', error);
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalBtnText;
+                    alert('Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo más tarde.');
+                }
             });
         }
     });
 </script>
+
+
+
+
 
 
 
